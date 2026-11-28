@@ -106,7 +106,13 @@ Output:
 
 Progress and log lines go to **stderr**; `--list` output goes to **stdout**, so it can be piped or redirected on its own.
 
-**Exit codes:** `0` OK · `1` some files failed · `2` bad options or setup problem · `3` nothing to download (no files found, none matched, or the site couldn't be read) · `4` not enough disk space · `5` stopped with Ctrl+C (partial files are kept and resume next time).
+**Exit codes:**<br>
+`0` OK<br>
+`1` some files failed<br>
+`2` bad options or setup problem<br>
+`3` nothing to download (no files found, none matched, or the site couldn't be read)<br>
+`4` not enough disk space<br>
+`5` stopped with Ctrl+C (partial files are kept and resume next time).
 
 **Examples**
 ```bat
