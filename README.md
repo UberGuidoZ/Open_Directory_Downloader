@@ -106,7 +106,7 @@ Output:
 
 Progress and log lines go to **stderr**; `--list` output goes to **stdout**, so it can be piped or redirected on its own.
 
-**Exit codes:**<br>
+**Exit codes:**<p>
 `0` OK<br>
 `1` some files failed<br>
 `2` bad options or setup problem<br>
