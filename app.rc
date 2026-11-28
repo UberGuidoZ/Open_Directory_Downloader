@@ -1,0 +1,36 @@
+/* Resources for Open Directory Downloader */
+
+/* Application icon (regenerate with: python make_icon.py) */
+1 ICON "app.ico"
+
+/* 1 = CREATEPROCESS_MANIFEST_RESOURCE_ID, 24 = RT_MANIFEST */
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION     2,1,4,0
+PRODUCTVERSION  2,1,4,0
+FILEFLAGSMASK   0x3F
+FILEFLAGS       0x0
+FILEOS          0x40004
+FILETYPE        0x1
+FILESUBTYPE     0x0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription",  "Open Directory Downloader (ODDL)"
+            VALUE "FileVersion",      "2.1.4"
+            VALUE "InternalName",     "oddl"
+            VALUE "CompanyName",      "UberGuidoZ"
+            VALUE "LegalCopyright",   "UberGuidoZ"
+            VALUE "OriginalFilename", "oddl.exe"
+            VALUE "ProductName",      "Open Directory Downloader"
+            VALUE "ProductVersion",   "2.1.4"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
